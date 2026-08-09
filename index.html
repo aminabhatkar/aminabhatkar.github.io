@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amina Bhatkar, Data Engineer</title>
+<meta name="description" content="Data Engineer with 5+ years in production Oracle and PL/SQL, now building on the modern data stack and shipping AI-augmented pipelines.">
+
+<meta property="og:title" content="Amina Bhatkar, Data Engineer">
+<meta property="og:description" content="Five years making enterprise data trustworthy. Now building with the modern stack and AI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aminabhatkar.github.io">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#fbfaf8;
+    --surface:#ffffff;
+    --ink:#1c1b19;
+    --ink-soft:#4a4843;
+    --ink-faint:#78756e;
+    --rule:#e4e0d8;
+    --accent:#8a5a30;
+    --accent-soft:#f3ece3;
+    --max:720px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#141312;
+      --surface:#1c1b19;
+      --ink:#f0ede8;
+      --ink-soft:#c3bfb7;
+      --ink-faint:#8d8981;
+      --rule:#302e2b;
+      --accent:#d5a271;
+      --accent-soft:#242220;
+    }
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .15s}
+  a:hover{border-bottom-color:var(--accent)}
+
+  /* ---------- header ---------- */
+  header{padding:88px 0 56px}
+  h1{
+    font-family:Lora,Georgia,serif;
+    font-size:clamp(2.1rem,6vw,2.9rem);
+    font-weight:600;
+    line-height:1.15;
+    letter-spacing:-.015em;
+    margin:0 0 4px;
+  }
+  .role{
+    font-size:1rem;
+    font-weight:500;
+    color:var(--accent);
+    letter-spacing:.02em;
+    margin:0 0 20px;
+  }
+  .lede{
+    font-family:Lora,Georgia,serif;
+    font-size:1.2rem;
+    line-height:1.6;
+    color:var(--ink-soft);
+    margin:0 0 28px;
+    max-width:34em;
+  }
+  .links{display:flex;flex-wrap:wrap;gap:0 22px;font-size:.94rem}
+  .links a{color:var(--ink-soft)}
+  .links a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+  .status{
+    margin-top:30px;
+    padding:12px 16px;
+    background:var(--accent-soft);
+    border-left:2px solid var(--accent);
+    font-size:.88rem;
+    color:var(--ink-soft);
+    border-radius:0 4px 4px 0;
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:44px 0;border-top:1px solid var(--rule)}
+  h2{
+    font-size:.76rem;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:.14em;
+    color:var(--ink-faint);
+    margin:0 0 30px;
+  }
+  h3{
+    font-family:Lora,Georgia,serif;
+    font-size:1.16rem;
+    font-weight:600;
+    line-height:1.35;
+    margin:0 0 2px;
+  }
+  p{margin:0 0 14px}
+  p:last-child{margin-bottom:0}
+
+  .item{margin-bottom:38px}
+  .item:last-child{margin-bottom:0}
+  .meta{
+    font-size:.82rem;
+    color:var(--ink-faint);
+    margin:0 0 12px;
+    letter-spacing:.01em;
+  }
+  .item p{color:var(--ink-soft);font-size:.97rem}
+
+  .stack{
+    margin-top:12px;
+    font-size:.8rem;
+    color:var(--ink-faint);
+    letter-spacing:.01em;
+  }
+  .stack strong{color:var(--ink-soft);font-weight:500}
+
+  .tag{
+    display:inline-block;
+    font-size:.68rem;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    color:var(--accent);
+    background:var(--accent-soft);
+    padding:2px 8px;
+    border-radius:3px;
+    vertical-align:middle;
+    margin-left:8px;
+    border:1px solid var(--rule);
+  }
+
+  ul{margin:0 0 14px;padding-left:20px;color:var(--ink-soft);font-size:.97rem}
+  li{margin-bottom:7px}
+
+  .skillgroup{margin-bottom:24px}
+  .skillgroup:last-child{margin-bottom:0}
+  .skillgroup h4{
+    font-size:.88rem;
+    font-weight:600;
+    margin:0 0 6px;
+    color:var(--ink);
+  }
+  .skillgroup p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+  footer{
+    padding:44px 0 72px;
+    border-top:1px solid var(--rule);
+    font-size:.9rem;
+    color:var(--ink-faint);
+  }
+  footer a{color:var(--ink-soft)}
+  .foot-note{margin-top:22px;font-size:.8rem}
+
+  @media (max-width:520px){
+    body{font-size:16px}
+    header{padding:56px 0 40px}
+    .links{gap:0 16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <h1>Amina Bhatkar</h1>
+    <p class="role">Data Engineer</p>
+    <p class="lede">Five years making enterprise data trustworthy. Now building on the modern stack and shipping AI-augmented pipelines.</p>
+    <nav class="links">
+      <a href="https://github.com/aminabhatkar">GitHub</a>
+      <a href="https://www.linkedin.com/in/aminabhatkar">LinkedIn</a>
+      <a href="mailto:aminambhatkar@gmail.com">aminambhatkar@gmail.com</a>
+    </nav>
+    <p class="status">Currently a System Engineer at Tata Consultancy Services, Mumbai. Open to Analytics Engineer and Data Engineer roles, and open to relocating to the UK or the Gulf.</p>
+  </header>
+
+  <section>
+    <h2>Selected work</h2>
+
+    <div class="item">
+      <h3>Kokanipedia</h3>
+      <p class="meta">Community dictionary and data platform for the Ratnagiri dialect of Kokani · May 2026 to present · <a href="https://kokanipedia.com">kokanipedia.com</a></p>
+      <p>Kokani is a living language with no machine-readable dataset behind it. Kokanipedia is my attempt to fix that. The product is a dictionary; the engineering underneath it is a data platform.</p>
+      <p>I designed the lexical schema from scratch, because there was nothing to copy. Every record carries Devanagari script, Roman transliteration, IPA, part of speech, English and Marathi glosses, and its own provenance and review status. The seed corpus is 64 entries across 8 categories, collected and validated by hand, and versioned like code.</p>
+      <p>Permissions for the three roles (contributor, moderator, admin) are enforced in Postgres using row-level security rather than in the interface, so an unauthorised client cannot read a pending submission or approve a word no matter how the request is made. Submissions run through script and field validation, Unicode NFC normalisation, and duplicate detection against approved entries, backed by a partial unique index so a duplicate cannot be approved even if it reaches the review queue. Validation in the application and a constraint in the database, doing the same job twice on purpose.</p>
+      <p>Every moderation decision records who made it and when, and nothing is hard-deleted, so a rejected entry stays recoverable.</p>
+      <p class="stack"><strong>PostgreSQL (Supabase)</strong> · Google OAuth · row-level security · Claude Code · Lovable</p>
+    </div>
+
+    <div class="item">
+      <h3>Human-in-the-loop content pipelines <span class="tag">Two shipped</span></h3>
+      <p class="meta">@imamalinspires and @quranic.reminders.co · May 2026 to present</p>
+      <p>Two scheduled Python pipelines that generate and publish social content, with the Claude API in the transform step and a Telegram approval gate before anything goes live. GitHub Actions triggers the run, the agent sleeps a random number of minutes so the posting pattern never looks mechanical, images are rendered with Pillow, Claude writes the caption, and a Telegram bot sends a preview with post, skip, or edit-caption. On approval the assets archive to Cloudflare R2 and publish through the Meta Graph API.</p>
+      <p>The approval step is the part I care about most. Anyone can add a yes-or-no gate; the edit path matters because the interesting case is not when the model is wrong, it is when it is nearly right. The Quranic reminders pipeline also renders Arabic with proper right-to-left support in the Amiri typeface, and uses deterministic per-entry colour palettes so the same source always renders the same way.</p>
+      <p>Both run entirely on GitHub Actions, so there is no server and no hosting cost.</p>
+      <p class="stack"><strong>Python</strong> · Claude API · Pillow · Telegram Bot API · Meta Graph API · Cloudflare R2 · GitHub Actions</p>
+    </div>
+
+    <div class="item">
+      <h3>Talking Fingers</h3>
+      <p class="meta">Two-way Indian Sign Language translator · Final-year capstone, published in IRJET</p>
+      <p>A translator that converts live video and images to text, and text back into sign images, so communication can go in both directions. We chose the harder version of the problem deliberately: American Sign Language has clean curated datasets, while Indian Sign Language has no standardised dataset and the signs are not uniform across users, so most of the work was dealing with inconsistent and incomplete data before any model could be trained.</p>
+      <p>The system reached over 92% sign recognition accuracy, a 30% improvement in recognition efficiency and a 25% reduction in translation errors. I co-authored the paper, published as <em>Indian Sign Language Translator using Residual Network and Computer Vision</em>. Built for Deaf and speech-impaired users.</p>
+      <p class="stack"><strong>Python</strong> · TensorFlow · OpenCV · residual networks</p>
+    </div>
+
+    <div class="item">
+      <h3>Imam Ali Inspires</h3>
+      <p class="meta">Mood-based quote browser · May 2026</p>
+      <p>A browser for the sayings of the Nahj al-Balagha, organised by mood rather than by topic, on the observation that often you do not know which quote you need, only how you feel. Keyword search across the full archive, category filtering, full-screen reading mode, and light and dark themes that remember your preference.</p>
+      <p>Two decisions I would defend. It shares a single JSON source of truth with the Instagram pipeline, so one dataset feeds both consumers and there are never two copies to keep in sync. And there is no backend, no build step and no framework, so it loads instantly and hosts anywhere.</p>
+      <p class="stack"><strong>HTML · CSS · JavaScript · JSON</strong> · static hosted</p>
+    </div>
+
+    <div class="item">
+      <h3>Prime Minds English Medium School</h3>
+      <p class="meta">Freelance · Oct to Dec 2025 · <a href="https://primeminds.co.in">primeminds.co.in</a></p>
+      <p>The school's official site, delivered end to end as a one-person job: requirements, content structure, build, optimisation, deployment and post-launch support. The client communication was as much of the work as the code was.</p>
+      <p class="stack"><strong>HTML · CSS · Bootstrap</strong> · Vercel</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="item">
+      <h3>Tata Consultancy Services</h3>
+      <p class="meta">System Engineer (PL/SQL Developer) · July 2023 to present · Mumbai</p>
+      <p>I work on an internal business continuity planning platform. It is the system Crisis Management Leads use across the organisation's global delivery centres, and it is also what auditors ask for when they review a project, so the data in it has to be right and it has to be traceable.</p>
+      <p>My title is PL/SQL developer but the work is broader. I own the schema and the data integrity for the modules I look after, and I coordinate database changes with the frontend team, QA and the business. Most of the business logic sits in the database as procedures, triggers and packages: identifying sub-services, scoring how critical they are, and driving the backup-strategy workflows. Keeping the logic close to the data has been better for performance and much better for auditability, because you can point at exactly where a number came from.</p>
+      <p>The compliance dashboard work is the part I have enjoyed most. The KRAs are defined by the business and the calculations behind them are not simple, so much of it is sitting with stakeholders to understand what they actually mean before writing any code. Those calculations used to run in the UI. Moving them down into the database made the dashboards faster and removed a whole class of state-consistency bugs we had been living with.</p>
+      <p>I also model the risk and drill-execution side, and the three-stage review and approval chain that drives the worklist engine. The users are spread across Colombia, the US, the UK and the Gulf, and I talk to them and to the product owners most days. That has probably taught me more than the technical work has.</p>
+    </div>
+
+    <div class="item">
+      <h3>LTI and LTIMindtree</h3>
+      <p class="meta">Data Engineer · January 2021 to May 2023 · Promoted from Graduate Engineer Trainee in 8 months</p>
+      <p>Two and a half years on one enterprise account, a Swedish oil and gas major, working from their raw source data all the way to the dashboards their leadership actually read. Three refineries, six product lines, sales across several countries, and a stack that was entirely Oracle from source system to visualisation.</p>
+      <p>I built the ETL in ODI 12c, pulling from JD Edwards, Salesforce, FCCS and EPBCS into the Autonomous Data Warehouse: staging schema, then final schema, then repository, then reports. On the reporting side I designed the OBIEE RPD schemas (star, snowflake, and hybrid where it had to be) and built the dashboards: operational P&amp;L, inventory, supply chain, cash flow, accounts receivable and payable, with multi-currency reporting in Swedish krona, euros and dollars and accounting measures such as rebate and EBITDA calculated in the warehouse.</p>
+      <p>A lot of it was unglamorous and that is the part I am most comfortable with. Converting JD Edwards date formats into something a business user could read. Cleansing 300+ source tables. Tuning queries with indexes, partitions, hints and statistics. These reports went to the CXO suite, so the accuracy bar was effectively zero tolerance and everything was validated before it shipped.</p>
+      <p>I handled production support on the same system I had built, which is the fastest way to learn what not to build next time, and introduced version control and automated release pipelines for our ODI and OAC deployments.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+
+    <div class="skillgroup">
+      <h4>Production-proven</h4>
+      <p>PL/SQL (packages, procedures, triggers, materialised views) · Oracle SQL and query optimisation · dimensional modelling (star, snowflake, hybrid; OBIEE RPD) · ETL with Oracle Data Integrator 12c · OBIEE 12c and Oracle Analytics Cloud · performance tuning · data validation, reconciliation and cleansing at scale</p>
+    </div>
+
+    <div class="skillgroup">
+      <h4>Working knowledge</h4>
+      <p>PostgreSQL, including row-level security and partial unique indexes · Python · Claude API in production · GitHub Actions for scheduling and CI/CD · REST API integration (Meta Graph, Telegram, Google Sheets, Google OAuth) · Supabase · Cloudflare R2 · Vercel · Power BI · Tableau · Git and GitHub · Agile/Scrum · production support and RCA</p>
+    </div>
+
+    <div class="skillgroup">
+      <h4>Currently building with</h4>
+      <p>dbt Core · BigQuery · Lovable</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education and credentials</h2>
+    <div class="item">
+      <h3>B.E. Information Technology</h3>
+      <p class="meta">M.H. Saboo Siddik College of Engineering, University of Mumbai · 2016 to 2020 · CGPA 8.73</p>
+      <p>Consistently top ten in the cohort. Event Manager, editor of the college magazine, and active in the ACM chapter.</p>
+    </div>
+    <div class="item">
+      <h3>Certifications and publications</h3>
+      <ul>
+        <li>Generative AI Leader, Google (2025)</li>
+        <li>AWS Partner: Accreditation (Technical)</li>
+        <li>TCS Digital Examination, Wings 1: Tableau and Informatica</li>
+        <li>IELTS Academic</li>
+        <li><em>Indian Sign Language Translator using Residual Network and Computer Vision</em>, IRJET (co-author)</li>
+        <li><em>RFID Based Universal Transaction System</em></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      <a href="mailto:aminambhatkar@gmail.com">aminambhatkar@gmail.com</a> ·
+      <a href="https://github.com/aminabhatkar">github.com/aminabhatkar</a> ·
+      <a href="https://www.linkedin.com/in/aminabhatkar">linkedin.com/in/aminabhatkar</a>
+    </p>
+    <p class="foot-note">Mumbai, India. Open to relocate. Built without a framework or a build step, which is the point.</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
